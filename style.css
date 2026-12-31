@@ -1,6 +1,6 @@
 :root {
-  --red: #ff0000;
-  --line: #c41a1d;
+  --red: #e52b40;
+  --line: #b32232;
   --gutter: clamp(20px, 5vw, 64px);
   --shade: linear-gradient(rgb(0 0 0 / 72%), rgb(0 0 0 / 72%));
 }
@@ -28,7 +28,9 @@ p + p { margin-top: 12px; }
 
 /* Topo */
 .hero-brand { text-align: center; }
-.logo { width: 190px; margin: -16px auto; }
+.hero-art { display: flex; justify-content: center; align-items: center; }
+.logo { width: 190px; margin: -16px -20px; }
+.ozzy { width: 130px; }
 .hero-brand p { max-width: 44ch; margin: 16px auto 0; }
 .hero-brand strong { font: 700 1.25em/1 Orbitron, sans-serif; color: var(--red); }
 
@@ -40,7 +42,7 @@ p + p { margin-top: 12px; }
   background: rgb(0 0 0 / 65%);
   transition: border-color .2s, background-color .2s;
 }
-.card:hover { border-color: var(--red); background: #1a0304; }
+.card:hover { border-color: var(--red); background: #140204; }
 .icon, .arrow { flex: none; fill: none; stroke: var(--red); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .icon { width: 40px; }
 .arrow { width: 24px; transition: transform .2s; }
@@ -62,8 +64,9 @@ p + p { margin-top: 12px; }
 /* Sobre */
 .about { position: relative; overflow: hidden; display: grid; gap: 24px; justify-items: center; padding-block: 48px; }
 .about > :not(.wave) { position: relative; }
-.about .mascot { width: 200px; }
-.about .mascot-stand { display: none; }
+.about .mascot { width: 180px; }
+.about .mascot-rock { display: none; }
+.tag { font: 400 15px/1.5 "Bruno Ace SC", sans-serif; color: var(--red); }
 .wave { position: absolute; right: 0; top: 50%; width: 126px; transform: translateY(-50%); opacity: .7; pointer-events: none; }
 
 /* Final */
@@ -82,10 +85,11 @@ p + p { margin-top: 12px; }
 @media (min-width: 700px) {
   body { font-size: 18px; }
   .more { display: inline; }
-  .logo { width: 240px; }
+  .logo { width: 260px; }
+  .ozzy { width: 190px; }
   h1 { font-size: 52px; }
-  .about { grid-template-columns: 240px 1fr; align-items: center; gap: 40px; }
-  .about .mascot { width: 240px; }
+  .about { grid-template-columns: 220px 1fr; align-items: center; gap: 40px; }
+  .about .mascot { width: 220px; }
   .end { grid-template-columns: 1fr 280px; align-items: center; gap: 40px; text-align: left; }
   .end-links { grid-template-columns: repeat(3, 1fr); }
   .end-links a { padding: 0 12px; }
@@ -95,12 +99,14 @@ p + p { margin-top: 12px; }
 /* Computador */
 @media (min-width: 1080px) {
   .hero { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: center; min-height: calc(100svh - 50px); }
-  .logo { width: 340px; margin-block: -28px; }
+  .logo { width: min(310px, 22vw); margin-block: -28px; }
+  .ozzy { width: min(280px, 20vw); }
   h1 { font-size: 68px; }
   .links { margin-top: 0; gap: 18px; }
   .card { padding: 22px; }
-  .about { grid-template-columns: 250px 1fr 250px; gap: 56px; padding-block: 88px; }
-  .about .mascot-stand { display: block; }
+  .about { grid-template-columns: 230px 1fr 230px; gap: 56px; padding-block: 88px; }
+  .about .mascot { width: 230px; }
+  .about .mascot-rock { display: block; }
   .end { grid-template-columns: 1fr 380px; padding-block: 88px; }
   .mascot-end { width: 380px; }
 }
