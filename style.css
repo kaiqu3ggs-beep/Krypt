@@ -30,6 +30,7 @@ p + p { margin-top: 12px; }
 .hero-brand { text-align: center; }
 .logo { width: 190px; margin: -16px auto; }
 .hero-brand p { max-width: 44ch; margin: 16px auto 0; }
+.hero-brand strong { font: 700 1.25em/1 Orbitron, sans-serif; color: var(--red); }
 
 /* Links */
 .links { display: grid; gap: 14px; margin-top: 24px; }
