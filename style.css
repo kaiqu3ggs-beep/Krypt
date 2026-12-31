@@ -74,8 +74,7 @@ p + p { margin-top: 12px; }
   transition: background-color .2s, color .2s;
 }
 .end-links a:hover { background: var(--red); color: #000; }
-/* espelhado: no Figma o texto das camisetas sai ao contrário */
-.mascot-end { width: 260px; transform: scaleX(-1); }
+.mascot-end { width: 260px; }
 
 /* Tablet */
 @media (min-width: 700px) {
